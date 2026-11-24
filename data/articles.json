@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
   "status": "synced-wechat-album",
-  "lastImportedAt": "2026-11-22T07:59:39.148Z",
-  "note": "通过公开合集自动同步「老赵市场笔记」文章目录；合集当前公开 65 篇，只保存标题、目录摘要、日期和公众号原文链接，不复制正文。",
+  "lastImportedAt": "2026-11-24T10:55:42.892Z",
+  "note": "通过公开合集自动同步「老赵市场笔记」文章目录；合集当前公开 66 篇，只保存标题、目录摘要、日期和公众号原文链接，不复制正文。",
   "items": [
+    {
+      "id": "wechat-d105801cf55b",
+      "category": "AI 实践",
+      "title": "AI 市场观察｜趋势分析第4篇",
+      "summary": "来自「老赵市场笔记」的原创文章。",
+      "date": "2026-11-24",
+      "theme": "coding",
+      "tags": [],
+      "featured": false,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDI3NDQ0OQ==&mid=2247484538&idx=1&sn=5b085a60f4c18c2a349ec96ab0e0ba37&chksm=f0a01384c7d79a92ec9f2c37274de9a96836517f909116664ad6b64738a37a5ce26be3705079",
+      "status": "published"
+    },
     {
       "id": "wechat-cd0bdd6fb607",
       "category": "市场观察",
