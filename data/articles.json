@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
   "status": "synced-wechat-album",
-  "lastImportedAt": "2026-11-24T10:55:42.892Z",
-  "note": "通过公开合集自动同步「老赵市场笔记」文章目录；合集当前公开 66 篇，只保存标题、目录摘要、日期和公众号原文链接，不复制正文。",
+  "lastImportedAt": "2026-11-28T08:55:20.798Z",
+  "note": "通过公开合集自动同步「老赵市场笔记」文章目录；合集当前公开 67 篇，只保存标题、目录摘要、日期和公众号原文链接，不复制正文。",
   "items": [
+    {
+      "id": "wechat-ca5f722f7459",
+      "category": "投资方法",
+      "title": "趋势周报｜老赵观察 2026-11-28",
+      "summary": "来自「老赵市场笔记」的原创文章。",
+      "date": "2026-11-28",
+      "theme": "method",
+      "tags": [],
+      "featured": false,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDI3NDQ0OQ==&mid=2247484548&idx=1&sn=b07d4b2283b81f340a19743e8a768908&chksm=f0a0137ac7d79a6c54416fe9f293d5da21e92fb3d535fcc008f7d556e37c72a43c6a86b0c016",
+      "status": "published"
+    },
     {
       "id": "wechat-d105801cf55b",
       "category": "AI 实践",
